@@ -1,4 +1,3 @@
-
 #!/bin/bash
 # SPDX-FileCopyrightText: 2026 Takumi Yokoyama
 # SPDX-License-Identifier: BSD-3-Clause
@@ -19,7 +18,7 @@ rmc = "$GNRMC,123519,A,3541.1234,N,14001.5678,E,0.0,0.0,251126,,,A*6F"
 
 def run(data, *args):
     return subprocess.run(
-        ["python3", "drone_project.py", *args],
+        ["./nmea2geojson", *args],
         input=data,
         text=True,
         capture_output=True
