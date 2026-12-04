@@ -1,5 +1,5 @@
 
-# drone_project
+# nmea2geojson
 
 [![test](https://github.com/s25c1126my-lang/New-Command/actions/workflows/test.yml/badge.svg)](https://github.com/s25c1126my-lang/New-Command/actions/workflows/test.yml)
 
@@ -45,7 +45,7 @@ NMEA形式のGPSデータを標準入力から受け取り、
 GeoJSONのPoint形式に変換します。
 
 ```bash
-$ echo '$GPGGA,123519,3541.1234,N,14001.5678,E,1,08,0.9,25.4,M,46.9,M,,*79' | python3 drone_project.py
+$ echo '$GPGGA,123519,3541.1234,N,14001.5678,E,1,08,0.9,25.4,M,46.9,M,,*79' | ./nmea2geojson
 ```
 
 出力結果：
@@ -85,7 +85,7 @@ GeoJSONのLineString形式で出力できます。
 $ printf '%s\n' \
   '$GPGGA,123519,3541.1234,N,14001.5678,E,1,08,0.9,25.4,M,46.9,M,,*79' \
   '$GPGGA,123520,3541.5678,N,14001.9876,E,1,08,0.9,26.0,M,46.9,M,,*70' \
-  | python3 drone_project.py --track
+  | ./nmea2geojson --track
 ```
 
 出力結果：
@@ -130,7 +130,7 @@ NMEA形式のGPSログを保存したファイル（`gps.log`）を用意しま�
 複数行のGPSログを一括してGeoJSON形式に変換できます。
 
 ```bash
-$ cat gps.log | python3 drone_project.py
+$ cat gps.log | ./nmea2geojson
 ```
 
 ### GPSの位置情報をファイルに保存する
@@ -139,13 +139,13 @@ $ cat gps.log | python3 drone_project.py
 変換結果をGeoJSONファイルとして保存できます。
 
 ```bash
-$ cat gps.log | python3 drone_project.py > points.geojson
+$ cat gps.log | ./nmea2geojson > points.geojson
 ```
 
 ### 飛行軌跡をファイルに保存する
 
 ```bash
-$ cat gps.log | python3 drone_project.py --track > flight.geojson
+$ cat gps.log | ./nmea2geojson --track > flight.geojson
 ```
 
 ### 飛行軌跡を地図上に表示する
@@ -161,7 +161,7 @@ geojson.ioなどのGeoJSON対応ツールで地図上に表示できます。
 ### ヘルプを表示する
 
 ```bash
-$ python3 drone_project.py --help
+$ ./nmea2geojson --help
 ```
 
 ## オプション

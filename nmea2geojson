@@ -1,12 +1,11 @@
-
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 Takumi Yokoyama
 # SPDX-License-Identifier: BSD-3-Clause
 
-import json
-import sys
+import json #Pythonの辞書をJSON形式に変換
+import sys  #標準入力・標準エラー出力・終了処理
 import math
-import argparse  
+import argparse  #	--track などの引数を処理
 
 def parse_nmea_latlon(lat_str, lat_dir, lon_str, lon_dir):
     """NMEAの度分表記を10進数の緯度経度に変換"""
