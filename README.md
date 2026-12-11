@@ -1,7 +1,7 @@
 
 # nmea2geojson
 
-[![test](https://github.com/s25c1126my-lang/New-Command/actions/workflows/test.yml/badge.svg)](https://github.com/s25c1126my-lang/New-Command/actions/workflows/test.yml)
+[![test](https://github.com/s25c1126my-lang/nmea2geojson/actions/workflows/test.yml/badge.svg)](https://github.com/s25c1126my-lang/nmea2geojson/actions/workflows/test.yml)
 
 ドローンなどのGPSログ（NMEAフォーマット）を標準入力から受け取り、
 GeoJSON形式に変換して標準出力するLinuxコマンドです。
@@ -33,8 +33,8 @@ GPSの測位地点や飛行軌跡を地図上に可視化するための
 以下のコマンドを順に実行してください。
 
 ```bash
-$ git clone https://github.com/s25c1126my-lang/New-Command.git
-$ cd New-Command
+$ git clone https://github.com/s25c1126my-lang/nmea2geojson.git
+$ cd nmea2geojson
 ```
 
 ## 使い方
